@@ -1,0 +1,93 @@
+.app-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    margin-left: 250px;
+    /* 사이드바 너비만큼 마진 */
+    padding: 40px;
+    background-color: white;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.page-content h1 {
+    font-size: 2rem;
+    color: #212529;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #343a40;
+    padding-bottom: 10px;
+}
+
+.education-panel {
+    width: 300px;
+    background-color: #f1f3f5;
+    border-left: 1px solid #dee2e6;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease;
+    overflow: hidden;
+}
+
+.education-panel.collapsed {
+    width: 50px;
+}
+
+.education-panel.expanded {
+    width: 300px;
+}
+
+.panel-header {
+    padding: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #e9ecef;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.panel-body {
+    padding: 20px;
+    font-size: 1rem;
+    color: #495057;
+}
+
+/* 업무용 단말기 느낌을 위한 스타일 보정 */
+* {
+    box-sizing: border-box;
+    border-radius: 0 !important;
+    /* 모든 둥근 모서리 제거 */
+}
+
+/* 스시 바 상호작용 페이지 */
+.sushibar-page .section-content {
+    font-size: 1.3em;
+    line-height: 1.9;
+}
+
+/* 편집 툴바 */
+.edit-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.font-size-btn {
+    background: #343a40;
+    color: white;
+    border: none;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.font-size-btn:hover {
+    background: #1a73e8;
+}

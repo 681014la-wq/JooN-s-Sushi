@@ -1,0 +1,244 @@
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #343a40;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #495057;
+    z-index: 1000;
+    transition: width 0.2s ease;
+    overflow: hidden;
+}
+
+.sidebar.sidebar-open {
+    width: 250px;
+}
+
+.sidebar.sidebar-collapsed {
+    width: 48px;
+}
+
+/* 토글 버튼 */
+.sidebar-toggle-btn {
+    background: none;
+    border: none;
+    color: #adb5bd;
+    padding: 12px 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom: 1px solid #495057;
+    flex-shrink: 0;
+}
+
+.sidebar-toggle-btn:hover {
+    color: white;
+    background: #495057;
+}
+
+/* 접힌 상태 아이콘 메뉴 */
+.sidebar-menu-collapsed {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item-icon-only {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 0;
+    cursor: pointer;
+    border-bottom: 1px solid #495057;
+    color: #adb5bd;
+    position: relative;
+}
+
+.menu-item-icon-only:hover {
+    background: #3e444a;
+    color: white;
+}
+
+.menu-item-icon-only.selected {
+    background: #212529;
+    color: white;
+    border-left: 4px solid #007bff;
+}
+
+
+.sidebar-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #495057;
+    background-color: #212529;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.lang-toggle {
+    display: flex;
+    background-color: #343a40;
+    border: 1px solid #495057;
+    padding: 2px;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    color: #adb5bd;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: none;
+}
+
+.lang-btn.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 1px solid #495057;
+    position: relative;
+    transition: none;
+    /* 애니메이션 사용 안 함 */
+}
+
+.menu-item-icon {
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.menu-item:hover {
+    background-color: #3e444a;
+}
+
+.menu-item.selected {
+    background-color: #212529;
+    font-weight: 700;
+}
+
+.menu-item.selected::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #007bff;
+}
+
+/* ========= Sidebar Bottom Actions ========= */
+.sidebar-actions {
+    margin-top: auto;
+    padding: 12px;
+    border-top: 1px solid #495057;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.translating-indicator {
+    font-size: 0.75rem;
+    color: #74c0fc;
+    font-style: italic;
+    text-align: center;
+}
+
+.sidebar-reset-btn {
+    width: 100%;
+    padding: 8px;
+    background: transparent;
+    color: #fa8787;
+    border: 1px solid #fa8787;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.15s;
+}
+
+.sidebar-reset-btn:hover {
+    background: rgba(250, 135, 135, 0.15);
+}
+
+.sidebar-edit-btn {
+    width: 100%;
+    padding: 8px;
+    background: #495057;
+    color: white;
+    border: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.15s;
+}
+
+.sidebar-edit-btn:hover {
+    background: #5a6268;
+}
+
+.sidebar-edit-btn.active {
+    background: #1e8e3e;
+}
+
+/* 직원 이름 + 로그아웃 */
+.sidebar-employee-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #495057;
+    font-size: 0.82rem;
+    color: #adb5bd;
+}
+
+.sidebar-logout-btn {
+    background: none;
+    border: 1px solid #6c757d;
+    color: #adb5bd;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.sidebar-logout-btn:hover {
+    border-color: #fa8787;
+    color: #fa8787;
+}
